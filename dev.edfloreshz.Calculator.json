@@ -53,6 +53,9 @@
     {
       "name": "libqalculate",
       "buildsystem": "autotools",
+      "build-options": {
+        "cxxflags": "-std=c++17"
+      },
       "sources": [
         {
           "type": "archive",
